@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">MiWearApp</string>
+    <string name="btn_ir_segunda">Ir a Segunda Vista</string>
+    <string name="mensaje_segunda">Esperando ritmo...</string>
+
+</resources>

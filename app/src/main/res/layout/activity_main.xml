@@ -1,0 +1,17 @@
+<androidx.wear.widget.BoxInsetLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/black"
+    android:padding="16dp">
+
+    <Button
+        android:id="@+id/btn_ir_segunda"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/btn_ir_segunda"
+        android:textColor="@color/white"
+        android:backgroundTint="@color/purple_500"
+        android:textSize="18sp"
+        android:layout_gravity="center"/>
+</androidx.wear.widget.BoxInsetLayout>
